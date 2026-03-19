@@ -103,5 +103,5 @@ Relevant coursework:
 
 ## Contact
 
-Email: maciwoyat@gmail.com  
+Email: blazingriveranalytics@gmail.com 
 LinkedIn: https://www.linkedin.com/in/macimwoyat/
