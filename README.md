@@ -12,10 +12,10 @@ My work focuses on building reproducible empirical pipelines using Stata, Python
 ## Research Interests
 
 - Macroeconomics and macro-finance
-- Housing markets and regional economic dynamics
 - Applied econometrics and causal inference
 - Machine learning methods 
 - Economic policy evaluation
+- Education and technology policy
 
 ---
 
